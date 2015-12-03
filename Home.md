@@ -4,12 +4,12 @@ You need to have installed gcc, binutils, bzip2, flex, python, perl, make,
 find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 # 1.Download SDK
 ```
-$ git clone https://github.com/softwinner-bu2/tina.git
+$ git clone https://github.com/pd2-linux/tina.git
 $ cd tina/dl
 $ wget http://launchpad.net/gcc-linaro/4.8/4.8-2014.04/+download/gcc-linaro-4.8-2014.04.tar.xz
 $ mkdir -p tina/lichee
 $ cd tina/lichee
-$ git clone https://github.com/softwinner-bu2/linux-3.4.git
+$ git clone https://github.com/pd2-linux/linux-3.4.git
 $ cd linux-3.4
 $ git checkout -b r16-v1.y
 ```
