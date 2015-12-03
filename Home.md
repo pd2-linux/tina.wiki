@@ -1,1 +1,23 @@
 Welcome to the tina wiki!
+# 0.Ubuntu 12.04 64bit enviroment
+You need to have installed gcc, binutils, bzip2, flex, python, perl, make,
+find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
+# 1.Download SDK
+$ git clone https://github.com/softwinner-bu2/tina.git
+$ cd tina/lichee
+$ git clone https://github.com/softwinner-bu3/linux-3.4
+$ cd linux-3.4
+$ git checkout -b r16-v1.y
+# 2.Compile SDK
+$ cd tina
+$ ./build.sh config
+  sun8iw5p1 -> tina -> evb -> linux-3.4
+$ ./build.sh debug
+# 3.Flash firmware
+## 3.1.Linux
+you can use LiveSuit to Flash firmware
+tool path:tools/aw_tools/LiveSuitV306_For_Linux32.zip,its for 32bit Linux OS
+tool path:tools/aw_tools/LiveSuitV306_For_Linux64.zip,its for 64bit Linux OS
+## 3.2.Windows
+youcan use PhoneSuit to Flash firmware
+tool path:tools/aw_tools/PhoenixSuit_CN.msi
