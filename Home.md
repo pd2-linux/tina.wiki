@@ -8,7 +8,7 @@ $ git clone https://github.com/softwinner-bu2/tina.git
 $ cd tina/dl
 $ wget http://launchpad.net/gcc-linaro/4.8/4.8-2014.04/+download/gcc-linaro-4.8-2014.04.tar.xz
 $ cd tina/lichee
-$ git clone https://github.com/softwinner-bu3/linux-3.4
+$ git clone https://github.com/softwinner-bu2/linux-3.4
 $ cd linux-3.4
 $ git checkout -b r16-v1.y
 ```
