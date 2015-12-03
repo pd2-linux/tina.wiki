@@ -3,8 +3,7 @@ Welcome to the tina wiki!
 You need to have installed gcc, binutils, bzip2, flex, python, perl, make,
 find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 # 1.Download SDK
-
-$ git clone https://github.com/softwinner-bu2/tina.git
+$ git clone https://github.com/softwinner-bu2/tina.git \n
 $ cd tina/lichee
 $ git clone https://github.com/softwinner-bu3/linux-3.4
 $ cd linux-3.4
