@@ -1,6 +1,6 @@
 Welcome to the tina wiki!
 # 0.Ubuntu 12.04 64bit enviroment
-You need to have installed gcc, binutils, bzip2, flex, python, perl, make,
+You need to have installed gcc, binutils, bzip2, flex, python, perl, make,awk,
 find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 # 1.Download SDK
 ```
