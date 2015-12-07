@@ -1,6 +1,6 @@
 Welcome to the tina wiki!
 # 0.Ubuntu 12.04 64bit enviroment
-You need to have installed gcc, binutils, bzip2, flex, python, perl, make,awk,
+You need to have installed gcc, binutils, bzip2, flex, python, perl, make,ia32-libs,
 find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 # 1.Download SDK
 ```
@@ -19,6 +19,7 @@ $ ./build.sh config
 $ ./build.sh debug
 ```
 # 3.Flash firmware
+firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
 ## 3.1.Linux
 ```
 you can use LiveSuit to Flash firmware
