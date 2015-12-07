@@ -31,3 +31,13 @@ tool path:tools/aw_tools/LiveSuitV306_For_Linux64.zip,its for 64bit Linux OS
 youcan use PhoneSuit to Flash firmware
 tool path:tools/aw_tools/PhoenixSuit_CN.msi
 ```
+# 4.Tina SDK Custome
+```
+you can use `make menuconfig to custome software packages
+you can use `make kernel_menuconfig` to custome linux kernel
+more infomantion refer to OpenWrt wiki
+```
+# 5.some spec configure
+5.1.bootloader env config:package/boot/uboot-sunxi/env.cfg
+5.2.board config:package/boot/uboot-sunxi/bootloader/sun8iw5p1/configs/evb/sys_config.fex
+5.3.systom partitions config:package/boot/uboot-sunxi/bootloader/sun8iw5p1/config/evb/sys_partition.fex
