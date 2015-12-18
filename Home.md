@@ -10,12 +10,21 @@ $ wget http://launchpad.net/gcc-linaro/4.8/4.8-2014.04/+download/gcc-linaro-4.8-
 $ mkdir -p tina/lichee
 $ cd tina/lichee
 $ git clone https://github.com/pd2-linux/linux-3.4.git
+$ cd linux-3.4
+//for r16
+$ git check r16-v1.y
+//for r8
+$ git check r8-v1.y
+
 ```
 # 2.Compile SDK
 ```
 $ cd tina
 $ ./build.sh config
+//for r16
   sun8iw5p1 -> tina -> evb -> linux-3.4
+//for r8
+  sun5i->tina->evb->linux-3.4
 $ ./build.sh debug
 ```
 # 3.Flash firmware
