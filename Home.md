@@ -27,8 +27,6 @@ $ git pull
 $ cd ../../
 $ make target/linux/clean V=s #clean linux kernel
 ```
-
-```
 # 2.Compile SDK
 ```
 $ cd tina
