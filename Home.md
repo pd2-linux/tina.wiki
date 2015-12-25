@@ -3,7 +3,7 @@ Welcome to the tina wiki!
 You need to have installed gcc, binutils, bzip2, flex, python, perl, make,ia32-libs,
 find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 # SDK Download and Update
-1.1.Download SDK
+## 1.1.Download SDK
 ```
 $ git clone https://github.com/pd2-linux/tina.git
 $ cd tina/dl
@@ -16,7 +16,7 @@ $ cd linux-3.4
 $ git checkout r16-v1.y
 //for r8
 $ git checkout r8-v1.y
-
+```
 ## 2.1 Update SDK
 If github-repo code update,you need sync code.
 ```
