@@ -6,15 +6,13 @@ find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 ## 1.1.Download SDK
 ```
 $ git clone https://github.com/pd2-linux/tina.git
-// $ cd tina/dl
-// $ wget http://launchpad.net/gcc-linaro/4.8/4.8-2014.04/+download/gcc-linaro-4.8-2014.04.tar.xz
 $ mkdir -p tina/lichee
 $ cd tina/lichee
 $ git clone https://github.com/pd2-linux/linux-3.4.git
 $ cd linux-3.4
-//for r16
+for r16
 $ git checkout r16-v1.y
-//for r8
+for r8
 $ git checkout r8-v1.y
 ```
 ## 2.1 Update SDK
@@ -38,7 +36,8 @@ $ ./build.sh config
 $ ./build.sh debug
 ```
 # 3.Flash firmware
-firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
+r16 firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
+r16 firmware put on tina/bin/sunxi/sun5i_tina_*_.img
 ## 3.1.Linux
 ```
 you can use LiveSuit to Flash firmware
