@@ -14,6 +14,8 @@ for r16
 $ git checkout r16-v1.y
 for r8
 $ git checkout r8-v1.y
+for r58
+$ git checkout r58-v1.y
 ```
 ## 2.1 Update SDK
 If github-repo code update,you need sync code.
