@@ -5,13 +5,13 @@ find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
 # SDK Download and Update
 ## 1.1.Download SDK
 ```
-$ git clone https://github.com/pd2-linux/tina.git
+$ git clone https://github.com/pd2-linux/tina.git -b tina-v1-dev
 $ mkdir -p tina/lichee
 $ cd tina/lichee
 $ git clone https://github.com/pd2-linux/linux-3.4.git
 $ cd linux-3.4
 for r16
-$ git checkout r16-v1.y
+$ git checkout r16-tina-v1.y
 for r8
 $ git checkout r8-v1.y
 for r58
