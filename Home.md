@@ -51,6 +51,11 @@ $ cp config/r58_config-3.4 target/linux/sunxi/config-3.4
 $ cp config/r58_defconfig .config
 $ make V=s
 ```
+## Compile bootloader
+```
+$ cd tina/lichee/brandy
+$ ./build.sh
+```
 # 3.Flash firmware
 r16 firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
 r16 firmware put on tina/bin/sunxi/sun5i_tina_*_.img
