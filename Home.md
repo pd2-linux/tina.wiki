@@ -9,13 +9,16 @@ $ git clone https://github.com/pd2-linux/tina.git -b tina-v1-dev
 $ mkdir -p tina/lichee
 $ cd tina/lichee
 $ git clone https://github.com/pd2-linux/linux-3.4.git
-$ cd linux-3.4
+$ cd tina/lichee/linux-3.4
 for r16
 $ git checkout r16-tina-v1.y
 for r8
 $ git checkout r8-v1.y
 for r58
 $ git checkout r58-v1.y
+$ git clone https://github.com/pd2-linux/brandy.git
+for r16
+$ git checkout r16-tina-v1.y
 ```
 ## 2.1 Update SDK
 If github-repo code update,you need sync code.
