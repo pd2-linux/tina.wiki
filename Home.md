@@ -16,7 +16,9 @@ for r8
 $ git checkout r8-v1.y
 for r58
 $ git checkout r58-v1.y
+$ cd tina/lichee/
 $ git clone https://github.com/pd2-linux/brandy.git
+$ cd tina/lichee/brandy
 for r16
 $ git checkout r16-tina-v1.y
 ```
