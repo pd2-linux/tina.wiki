@@ -44,7 +44,7 @@ $ cd ../../
 $ make target/linux/clean V=s #clean linux kernel
 ```
 # 2.Compile SDK
-## R8 and R16
+## 2.1.R8 and R16
 ```
 $ cd tina
 $ ./build.sh config
@@ -55,7 +55,7 @@ $ ./build.sh config
 $ source scripts/setenv.sh 
 $ ./build.sh debug
 ```
-## R58
+## 2.2.R58
 ```
 $ cd tina
 $ ./scripts/feeds install -a
@@ -63,14 +63,14 @@ $ cp config/r58_config-3.4 target/linux/sunxi/config-3.4
 $ cp config/r58_defconfig .config
 $ make V=s
 ```
-## Compile bootloader
+## 2.3.Compile bootloader
 ```
 $ cd tina/lichee/brandy
 $ ./build.sh
 ```
 # 3.Flash firmware
 r16 firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
-r16 firmware put on tina/bin/sunxi/sun5i_tina_*_.img
+r8 firmware put on tina/bin/sunxi/sun5i_tina_*_.img
 ## 3.1.Linux
 ```
 you can use LiveSuit to Flash firmware
