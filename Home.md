@@ -70,6 +70,11 @@ $ cd tina/lichee/brandy
 $ ./build.sh
 ```
 # 3.Flash firmware
+After compile Tina successfully, you can use the following command to pack tina to a firmware image:
+```
+$ pack [-d] //source scripts/setenv.sh must be done before
+```
+with option -d you can use an AllWinnertech TF card to check the log information, or you can use pack and an uart cable. 
 r16 firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
 r8 firmware put on tina/bin/sunxi/sun5i_tina_*_.img
 ## 3.1.Linux
