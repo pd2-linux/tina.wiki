@@ -6,7 +6,8 @@ If you are using Ubuntu 14.04 or later version, you might have problems to insta
 ```
 $sudo -i  
 $cd /etc/apt/sources.list.d
-$echo "deb http://old-releases.ubuntu.com/ubuntu/ raring main restricted universe multiverse" > ia32-libs-raring.list   $apt-get update
+$echo "deb http://old-releases.ubuntu.com/ubuntu/ raring main restricted universe multiverse" > ia32-libs-raring.list
+$apt-get update
 $apt-get install ia32-libs
 $rm ia32-libs-raring.list
 ```
