@@ -1,10 +1,16 @@
 Welcome to the tina wiki!
-# 0.Ubuntu 12.04 64bit enviroment
-You need to have installed gcc, binutils, bzip2, flex, python, perl, make,ia32-libs,
-find, grep, diff, unzip, gawk, getopt, subversion, libz-dev and libc headers.
-# SDK Download and Update
+# 0.Ubuntu Environment Configutaion
+Tina only supports 64 Bit Ubuntu 12.04/14.04. And you need to install the following packages by using **$sudo apt-get install** command :  gcc, binutils, bzip2, flex, python, perl, make,ia32-libs, grep, unzip, gawk, subversion, libz-dev, libncurses5, g++ ，libncurses5-dev, ncurses-term, zlib1g-dev, bison, autoconf, vim and libc headers.
+If you are using Ubuntu 14.04 or later version, you might have problems to install ia32-libs, and here is the solution:
+$sudo -i  
+$cd /etc/apt/sources.list.d
+$echo "deb http://old-releases.ubuntu.com/ubuntu/ raring main restricted universe multiverse" > ia32-libs-raring.list   $apt-get update
+$apt-get install ia32-libs
+$rm ia32-libs-raring.list
+
+# 1.SDK Download and Update
 ## 1.1.Download SDK
-```
+``` 
 $ git clone https://github.com/pd2-linux/tina.git -b tina-v1-dev
 $ mkdir -p tina/lichee
 $ cd tina/lichee
@@ -16,14 +22,16 @@ for r8
 $ git checkout r8-v1.y
 for r58
 $ git checkout r58-v1.y
+// download brandy for tina
 $ cd tina/lichee/
 $ git clone https://github.com/pd2-linux/brandy.git
 $ cd tina/lichee/brandy
+// the same way to switch to R8/R16/R58 branches
 for r16
 $ git checkout r16-tina-v1.y
-```
-## 2.1 Update SDK
-If github-repo code update,you need sync code.
+// ...  
+## 1.2 Update SDK
+If github-repo code updated, you need to sync code.
 ```
 $ cd tina
 $ git pull
@@ -38,9 +46,10 @@ $ make target/linux/clean V=s #clean linux kernel
 $ cd tina
 $ ./build.sh config
 //for r16
-  sun8iw5p1 -> tina -> ？ -> linux-3.4
+  sun8iw5p1 -> tina -> ？ -> linux-3.4  //? depends on your boards
 //for r8
   sun5i->tina->？->linux-3.4
+$ source scripts/setenv.sh 
 $ ./build.sh debug
 ```
 ## R58
@@ -67,7 +76,7 @@ tool path:tools/aw_tools/LiveSuitV306_For_Linux64.zip,its for 64bit Linux OS
 ```
 ## 3.2.Windows
 ```
-youcan use PhoneSuit to Flash firmware
+you can use PhoneSuit to Flash firmware
 tool path:tools/aw_tools/PhoenixSuit_CN.msi
 ```
 # 4.Tina SDK Custome
