@@ -1,12 +1,14 @@
 Welcome to the tina wiki!
 # 0.Ubuntu Environment Configutaion
 Tina only supports 64 Bit Ubuntu 12.04/14.04. And you need to install the following packages by using **$sudo apt-get install** command :  gcc, binutils, bzip2, flex, python, perl, make,ia32-libs, grep, unzip, gawk, subversion, libz-dev, libncurses5, g++ ，libncurses5-dev, ncurses-term, zlib1g-dev, bison, autoconf, vim and libc headers.
-If you are using Ubuntu 14.04 or later version, you might have problems to install ia32-libs, and here is the solution:
+## If you are using Ubuntu 14.04 or later version, you might have problems to install ia32-libs, and here is the solution:
+```
 $sudo -i  
 $cd /etc/apt/sources.list.d
 $echo "deb http://old-releases.ubuntu.com/ubuntu/ raring main restricted universe multiverse" > ia32-libs-raring.list   $apt-get update
 $apt-get install ia32-libs
 $rm ia32-libs-raring.list
+```
 
 # 1.SDK Download and Update
 ## 1.1.Download SDK
@@ -30,6 +32,7 @@ $ cd tina/lichee/brandy
 for r16
 $ git checkout r16-tina-v1.y
 // ...  
+```
 ## 1.2 Update SDK
 If github-repo code updated, you need to sync code.
 ```
