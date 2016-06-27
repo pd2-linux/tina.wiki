@@ -75,15 +75,18 @@ After compile Tina successfully, you can use the following command to pack tina 
 $ pack [-d] //source scripts/setenv.sh must be done before
 ```
 with option -d you can use an AllWinnertech TF card to check the log information, or you can use pack and an uart cable. 
+Firmware images are under directory: tina/bin/sunxi/
+```
 r16 firmware put on tina/bin/sunxi/sun8iw5p1_tina_*_.img
 r8 firmware put on tina/bin/sunxi/sun5i_tina_*_.img
-## 3.1.Linux
+```
+## 3.1.Linux tools 
 ```
 you can use LiveSuit to Flash firmware
 tool path:tools/aw_tools/LiveSuitV306_For_Linux32.zip,its for 32bit Linux OS
 tool path:tools/aw_tools/LiveSuitV306_For_Linux64.zip,its for 64bit Linux OS
 ```
-## 3.2.Windows
+## 3.2.Windows tools
 ```
 you can use PhoneSuit to Flash firmware
 tool path:tools/aw_tools/PhoenixSuit_CN.msi
