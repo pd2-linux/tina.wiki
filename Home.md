@@ -15,6 +15,7 @@ $rm ia32-libs-raring.list
 # 1.SDK Download and Update
 ## 1.1.Download SDK
 ``` 
+//Do not run it in root 
 $ git clone https://github.com/pd2-linux/tina.git -b tina-v1-dev
 $ mkdir -p tina/lichee
 $ cd tina/lichee
@@ -26,6 +27,7 @@ for r8
 $ git checkout r8-v1.y
 for r58
 $ git checkout r58-v1.y
+
 // download brandy for tina
 $ cd tina/lichee/
 $ git clone https://github.com/pd2-linux/brandy.git
