@@ -1,6 +1,6 @@
 Welcome to the tina wiki!
 # 0.Ubuntu Environment Configutaion
-Tina only supports 64 Bit Ubuntu 12.04/14.04. And you need to install the following packages by using **$sudo apt-get install** command :  git, gcc, binutils, bzip2, flex, python, perl, make,ia32-libs, grep, unzip, gawk, subversion, libz-dev, libncurses5, g++ ，libncurses5-dev, ncurses-term, zlib1g-dev, bison, autoconf, vim and libc headers.
+Tina only supports 64 Bit Ubuntu 12.04/14.04. And you need to install the following packages by using **$sudo apt-get install** command :  git, gcc, binutils, bzip2, flex, python, perl, make,ia32-libs, grep, libssl-dev, unzip, gawk, subversion, libz-dev, libncurses5, g++ ，libncurses5-dev, ncurses-term, zlib1g-dev, bison, autoconf, vim and libc headers.
 ## 0.1.For Ubuntu 14.04 
 If you are using Ubuntu 14.04 or later version, you might have problems to install ia32-libs, and here is the solution:
 ```
